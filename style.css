@@ -1,7 +1,4 @@
-
-/* GENERAL SETTINGS */
-
-* {
+{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -27,8 +24,6 @@ img {
     width: 100%;
     display: block;
 }
-
-/* NAVIGATION */
 
 .header {
     width: 100%;
@@ -86,8 +81,6 @@ img {
     background-color: #98663d;
     transform: scale(1.05);
 }
-
-/* HERO SECTION */
 
 .hero {
     height: 650px;
@@ -177,8 +170,6 @@ img {
     }
 }
 
-/* ABOUT SECTION */
-
 .about {
     max-width: 1150px;
     margin: 100px auto;
@@ -227,8 +218,6 @@ img {
     transform: translateX(5px);
 }
 
-/* SECTION HEADINGS */
-
 .section-heading {
     text-align: center;
     margin-bottom: 55px;
@@ -243,8 +232,6 @@ img {
 .section-heading > p:last-child {
     color: #827469;
 }
-
-/* MENU SECTION */
 
 .menu-section {
     background-color: #f0e7da;
@@ -324,8 +311,6 @@ img {
     white-space: nowrap;
 }
 
-/* GALLERY SECTION */
-
 .gallery-section {
     padding: 100px 25px;
 }
@@ -373,8 +358,6 @@ img {
 .gallery-item:hover .gallery-caption {
     opacity: 1;
 }
-
-/* LOCATION SECTION */
 
 .location-section {
     background-color: #eee3d5;
@@ -426,8 +409,6 @@ img {
     display: block;
 }
 
-/* FOOTER */
-
 .footer {
     background-color: #2b1d17;
     color: #f8eee3;
@@ -463,8 +444,6 @@ img {
     font-size: 12px;
 }
 
-/* RESPONSIVE DESIGN - TABLET */
-
 @media (max-width: 900px) {
 
     .nav-links {
@@ -491,8 +470,6 @@ img {
         grid-template-columns: 1fr;
     }
 }
-
-/* RESPONSIVE DESIGN - MOBILE */
 
 @media (max-width: 600px) {
 
