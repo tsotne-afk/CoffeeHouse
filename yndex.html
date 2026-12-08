@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coffee House - საუკეთესო ყავა, გემრიელი საუზმე და მყუდრო გარემო.">
+    <title>COFFEE HOUSE | Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">COFFEE<span>HOUSE.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">მთავარი</a></li>
+                <li><a href="#menu">მენიუ</a></li>
+                <li><a href="#gallery">გალერეა</a></li>
+                <li><a href="#location">კონტაქტი</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-button">შეუკვეთე</a>
+        </nav>
+    </header>
+
+    <!-- HERO / VIDEO SECTION -->
+    <section class="hero" id="home">
+
+        <video class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               poster="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1920">
+            <source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_25fps.mp4"
+                    type="video/mp4">
+            თქვენი ბრაუზერი ვიდეოს ვერ აჩვენებს.
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="hero-subtitle">WELCOME TO OUR CAFE</p>
+
+            <h1>ყავის პატარა სამყარო</h1>
+
+            <p class="hero-description">
+                ყოველი დღე იწყება კარგი ყავით,
+                სასიამოვნო გარემოთი და ღიმილით.
+            </p>
+
+            <a href="#menu" class="hero-button">
+                აღმოაჩინე მენიუ
+            </a>
+        </div>
+
+        <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                alt="კაფეს მყუდრო ინტერიერი">
+        </div>
+
+        <div class="about-content">
+            <p class="section-label">OUR STORY</p>
+
+            <h2>ადგილი, სადაც ყავა ხელოვნებად იქცევა</h2>
+
+            <p>
+                COFFEE HOUSE არის ადგილი, სადაც თითოეული ფინჯანი
+                სიყვარულით მზადდება. ჩვენ გვჯერა, რომ კარგი ყავა
+                მხოლოდ სასმელი არ არის — ის სასიამოვნო მომენტების
+                ნაწილია.
+            </p>
+
+            <p>
+                შემოგვიერთდი, დააგემოვნე ჩვენი სპეციალური ყავა
+                და გაატარე დრო მეგობრულ გარემოში.
+            </p>
+
+            <a href="#gallery" class="text-link">გაიცანი ჩვენი სივრცე →</a>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p class="section-label">OUR MENU</p>
+            <h2>ჩვენი მენიუ</h2>
+            <p>შეარჩიე შენი საყვარელი გემო</p>
+        </div>
+
+        <div class="menu-container">
+
+            <!-- COFFEE -->
+            <div class="menu-category">
+                <div class="menu-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800"
+                        alt="ყავა">
+                </div>
+
+                <h3>Specialty Coffee</h3>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Espresso</h4>
+                        <p>კლასიკური, არომატული ყავა</p>
+                    </div>
+                    <span>7 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Cappuccino</h4>
+                        <p>ესპრესო რძის ნაზი ქაფით</p>
+                    </div>
+                    <span>10 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Caramel Latte</h4>
+                        <p>ლატე კარამელის სიროფით</p>
+                    </div>
+                    <span>13 ₾</span>
+                </div>
+            </div>
+
+            <!-- BREAKFAST -->
+            <div class="menu-category">
+                <div class="menu-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+                        alt="საუზმე და კრუასანი">
+                </div>
+
+                <h3>Breakfast & Pastries</h3>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Butter Croissant</h4>
+                        <p>ფრანგული კარაქიანი კრუასანი</p>
+                    </div>
+                    <span>8 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Avocado Toast</h4>
+                        <p>ტოსტი ავოკადოთი და მწვანილით</p>
+                    </div>
+                    <span>18 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Chocolate Cake</h4>
+                        <p>შოკოლადის ნაზი დესერტი</p>
+                    </div>
+                    <span>12 ₾</span>
+                </div>
+            </div>
+
+            <!-- DRINKS -->
+            <div class="menu-category">
+                <div class="menu-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=800"
+                        alt="მატჩა">
+                </div>
+
+                <h3>Drinks & Matcha</h3>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Matcha Latte</h4>
+                        <p>იაპონური მატჩა რძით</p>
+                    </div>
+                    <span>14 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Iced Coffee</h4>
+                        <p>ცივი ყავა ყინულით</p>
+                    </div>
+                    <span>11 ₾</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h4>Fresh Lemonade</h4>
+                        <p>ახალი ლიმონის გამაგრილებელი სასმელი</p>
+                    </div>
+                    <span>9 ₾</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+            <p class="section-label">OUR GALLERY</p>
+            <h2>ჩვენი პატარა სამყარო</h2>
+            <p>ყოველი დეტალი განსაკუთრებულია</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=900"
+                    alt="ყავის მომზადება">
+                <div class="gallery-caption">Coffee Moments</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                    alt="კაფეს ინტერიერი">
+                <div class="gallery-caption">Our Interior</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900"
+                    alt="ახალი კრუასანი">
+                <div class="gallery-caption">Fresh Pastries</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900"
+                    alt="ლატე">
+                <div class="gallery-caption">Perfect Latte</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900"
+                    alt="ყავის ფინჯანი">
+                <div class="gallery-caption">Coffee Time</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900"
+                    alt="კაფეს გარემო">
+                <div class="gallery-caption">Cozy Atmosphere</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section class="location-section" id="location">
+
+        <div class="section-heading">
+            <p class="section-label">FIND US</p>
+            <h2>გვეწვიე ჩვენს კაფეში</h2>
+            <p>ჩვენ ყოველთვის გელოდებით!</p>
+        </div>
+
+        <div class="location-container">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <span>📍</span>
+                    <div>
+                        <h3>მისამართი</h3>
+                        <p>რუსთაველის გამზირი, თბილისი, საქართველო</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>🕒</span>
+                    <div>
+                        <h3>სამუშაო საათები</h3>
+                        <p>ორშაბათი - პარასკევი: 08:00 - 22:00</p>
+                        <p>შაბათი - კვირა: 09:00 - 23:00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>📞</span>
+                    <div>
+                        <h3>ტელეფონი</h3>
+                        <p>+995 555 00 00 00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>✉️</span>
+                    <div>
+                        <h3>ელფოსტა</h3>
+                        <p>hello@coffeehouse.ge</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="map">
+                <!-- შეცვალე query შენი კაფეს ზუსტი მისამართით -->
+                <iframe
+                    src="https://www.google.com/maps?q=Rustaveli+Avenue,+Tbilisi,+Georgia&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Coffee House location map">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">COFFEE<span>HOUSE.</span></a>
+
+        <p>ყავა, რომელიც შენს დღეს განსაკუთრებულს ხდის.</p>
+
+        <div class="footer-links">
+            <a href="#home">მთავარი</a>
+            <a href="#menu">მენიუ</a>
+            <a href="#gallery">გალერეა</a>
+            <a href="#location">კონტაქტი</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 COFFEE HOUSE. ყველა უფლება დაცულია.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+
+</body>
+</html>
