@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motors | Premium Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ELITE MOTORS</div>
+
+    <nav>
+        <a class="selected" onclick="showPage('home',this)">Home</a>
+        <a onclick="showPage('cars',this)">Our Cars</a>
+        <a onclick="showPage('about',this)">About Us</a>
+        <a onclick="showPage('history',this)">History</a>
+        <a onclick="showPage('contact',this)">Contact</a>
+    </nav>
+</header>
+
+<div id="home" class="page active">
+
+    <div class="hero">
+        <h1>DRIVE YOUR DREAM</h1>
+        <p>Discover exceptional cars. Experience extraordinary quality.</p>
+
+        <button class="btn" onclick="showPage('cars')">
+            EXPLORE OUR CARS
+        </button>
+    </div>
+
+    <section>
+        <h2 class="section-title">Featured Vehicles</h2>
+        <div class="cars-grid" id="featuredCars"></div>
+    </section>
+
+</div>
+
+<div id="cars" class="page">
+
+    <div class="banner">
+        <h1>OUR CAR COLLECTION</h1>
+        <p>Find the perfect vehicle for your lifestyle.</p>
+    </div>
+
+    <section>
+        <h2 class="section-title">Available Vehicles</h2>
+        <div class="cars-grid" id="allCars"></div>
+    </section>
+
+</div>
+
+<div id="about" class="page">
+
+    <div class="banner">
+        <h1>ABOUT ELITE MOTORS</h1>
+        <p>Passion for cars. Commitment to excellence.</p>
+    </div>
+
+    <section class="content">
+
+        <h2>Who We Are</h2>
+
+        <p>
+            Elite Motors is a premium automotive dealership
+            dedicated to helping customers discover exceptional
+            vehicles. We believe buying a car should be an exciting,
+            comfortable and trustworthy experience.
+        </p>
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Our mission is to offer quality vehicles,
+            professional customer service and a premium
+            car-buying experience.
+        </p>
+
+        <h2>Why Choose Us?</h2>
+
+        <p>
+            Quality vehicles, transparent pricing,
+            personalized service and a passion for
+            automotive excellence.
+        </p>
+
+    </section>
+
+</div>
+
+<!-- HISTORY PAGE -->
+
+<div id="history" class="page">
+
+    <div class="banner">
+        <h1>OUR HISTORY</h1>
+        <p>A journey driven by passion.</p>
+    </div>
+
+    <section class="content">
+
+        <h2>Our Journey</h2>
+
+        <p>
+            Every successful journey starts with a vision.
+            Elite Motors represents a passion for exceptional
+            automobiles and outstanding customer service.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>2015 – The Beginning</h3>
+                <p>Our automotive journey began with a vision.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2018 – Expansion</h3>
+                <p>Our collection expanded with premium brands.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2022 – New Opportunities</h3>
+                <p>We focused on improving our customer experience.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2026 – Looking Forward</h3>
+                <p>We continue to grow and improve our services.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<div id="contact" class="page">
+
+    <div class="banner">
+        <h1>CONTACT US</h1>
+        <p>We are here to help you find your dream car.</p>
+    </div>
+
+    <section>
+
+        <div class="contact-grid">
+
+            <div class="contact-box">
+                <h2>Our Location</h2>
+                <p>Tbilisi, Georgia</p>
+                <p>Address: Add your dealership address</p>
+            </div>
+
+            <div class="contact-box">
+                <h2>Contact Information</h2>
+                <p>Phone: +995 XXX XX XX XX</p>
+                <p>Email: info@elitemotors.ge</p>
+                <p>Monday – Saturday</p>
+                <p>10:00 – 19:00</p>
+            </div>
+
+            <div class="contact-box">
+
+                <h2>Send a Message</h2>
+
+                <form action="mailto:info@elitemotors.ge"
+                      method="post"
+                      enctype="text/plain">
+
+                    <input type="text"
+                           name="name"
+                           placeholder="Your Name"
+                           required>
+
+                    <input type="email"
+                           name="email"
+                           placeholder="Your Email"
+                           required>
+
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Your Message"
+                              required></textarea>
+
+                    <button class="btn" type="submit">
+                        SEND MESSAGE
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+        <h2 class="section-title">Find Our Location</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Tbilisi,Georgia&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;border-radius:8px;"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+</div>
+
+<footer>
+    © 2026 <span>ELITE MOTORS</span>. All Rights Reserved.
+</footer>
+
+<script>
+
+
+const cars = [
+
+    {
+        name: "Mercedes-Benz E-Class",
+        year: "2022",
+        fuel: "Petrol",
+        price: "$45,000",
+        image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1000",
+        alt: "Mercedes-Benz E-Class"
+    },
+
+    {
+        name: "BMW M4",
+        year: "2023",
+        fuel: "Petrol",
+        price: "$62,000",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M4%20Competition%20Coup%C3%A9%20%28G82%2C%202022%29%20%2852569262749%29.jpg",
+        alt: "BMW M4 Competition"
+    },
+
+    {
+        name: "Porsche 911",
+        year: "2021",
+        fuel: "Petrol",
+        price: "$95,000",
+        image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1000",
+        alt: "Porsche 911"
+    },
+
+    {
+        name: "Audi RS7",
+        year: "2022",
+        fuel: "Petrol",
+        price: "$78,000",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20RS7%201.jpg",
+        alt: "Audi RS7"
+    },
+
+    {
+        name: "Toyota Camry",
+        year: "2023",
+        fuel: "Hybrid",
+        price: "$28,000",
+        image: "https://autorider.ge/wp-content/uploads/2022/05/2023-Toyota-Camry-5-1.jpg",
+        alt: "Toyota Camry"
+    },
+
+    {
+        name: "Hyundai Tucson",
+        year: "2022",
+        fuel: "Diesel",
+        price: "$85,000",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmLtU0ejtAw2AOqKuacN9I1wX4ZRq32zIa4a9EeisOBx_QeKkn0QPDBzh7&s=10",
+        alt: "Hyundai Tucson"
+    },
+
+    {
+        name: "Ford Mustang",
+        year: "2021",
+        fuel: "Petrol",
+        price: "$39,000",
+        image: "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1000",
+        alt: "Ford Mustang"
+    },
+
+    {
+        name: "Chevrolet Camaro",
+        year: "2022",
+        fuel: "Petrol",
+        price: "$42,000",
+        image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1000",
+        alt: "Chevrolet Camaro"
+    },
+
+    {
+        name: "Ferrari F8",
+        year: "2021",
+        fuel: "Petrol",
+        price: "$180,000",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Ferrari%20F8.jpg",
+        alt: "Ferrari F8"
+    },
+
+    {
+        name: "Lamborghini Huracan",
+        year: "2022",
+        fuel: "Petrol",
+        price: "$220,000",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20Lamborghini%20Huracan%20Tecnica.jpg",
+        alt: "Lamborghini Huracan"
+    },
+
+    {
+        name: "Ferrari F8 Tributo",
+        year: "2023",
+        fuel: "Electric",
+        price: "$70,000",
+        image: "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=1000",
+        alt: "Ferrari F8 Tributo"
+    },
+
+    {
+        name: "Nissan GT-R",
+        year: "2021",
+        fuel: "Petrol",
+        price: "$110,000",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Nissan%20GT-R%20%282021%29%20%2852573697434%29.jpg",
+        alt: "Nissan GT-R"
+    }
+
+];
+
+function createCarCard(car, featured = false) {
+
+    return `
+        <div class="car-card">
+
+            <img
+                src="${car.image}"
+                alt="${car.alt}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/222222/ffffff?text=${encodeURIComponent(car.name)}';"
+            >
+
+            <div class="car-info">
+
+                <h3>${car.name}</h3>
+
+                <p>
+                    ${featured
+                        ? "Luxury and performance."
+                        : car.year + " | Automatic | " + car.fuel}
+                </p>
+
+                <div class="price">${car.price}</div>
+
+                <button class="btn"
+                    onclick="contactCar('${car.name}')">
+
+                    ${featured ? "View Cars" : "Buy / Enquire"}
+
+                </button>
+
+            </div>
+
+        </div>
+    `;
+}
+
+document.getElementById("featuredCars").innerHTML =
+    cars.slice(0, 3)
+        .map(car => createCarCard(car, true))
+        .join("");
+
+
+// DISPLAY ALL CARS
+
+document.getElementById("allCars").innerHTML =
+    cars.map(car => createCarCard(car))
+        .join("");
+
+function showPage(pageId, link) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+
+    document.querySelectorAll("nav a").forEach(a => {
+        a.classList.remove("selected");
+    });
+
+    if (link) {
+        link.classList.add("selected");
+    } else {
+
+        const pageNames = {
+            home: "Home",
+            cars: "Our Cars",
+            about: "About Us",
+            history: "History",
+            contact: "Contact"
+        };
+
+        document.querySelectorAll("nav a").forEach(a => {
+            if (a.textContent.trim() === pageNames[pageId]) {
+                a.classList.add("selected");
+            }
+        });
+    }
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+function contactCar(carName) {
+
+    showPage("contact");
+
+    document.getElementById("message").value =
+        "Hello! I am interested in purchasing the " +
+        carName +
+        ". Please contact me with more information.";
+}
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
